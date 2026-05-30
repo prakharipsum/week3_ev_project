@@ -67,7 +67,7 @@ The original dataset did not include price values, so I generated a realistic sy
 The project is deployed using Streamlit Cloud.
 You can open the app from this link:
 
-https://week3evproject-88fgyq7ws8tmez3tvio4hs.streamlit.app/
+https://evchatbottest-jk4yx6rmztkgz9wuak4kek.streamlit.app/
 
 ---
 
